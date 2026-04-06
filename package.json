@@ -1,0 +1,36 @@
+{
+  "name": "autometa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "postinstall": "npx puppeteer browsers install chromium",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.14.0",
+    "chalk": "^4.1.2",
+    "cheerio": "^1.2.0",
+    "config": "^4.4.1",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "open": "^11.0.0",
+    "puppeteer": "^24.40.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KrishRadadiya2583/Registration_Automation.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KrishRadadiya2583/Registration_Automation/issues"
+  },
+  "homepage": "https://github.com/KrishRadadiya2583/Registration_Automation#readme"
+}
